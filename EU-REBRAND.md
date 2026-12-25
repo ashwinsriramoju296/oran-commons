@@ -1,6 +1,9 @@
-# ORAN-COMMONS (EU rebrand)
+# ran-stack-eu
 
-Fork of an AGPL-3.0 project. Original copyright and license notice stay in place. This fork stays open source under AGPL-3.0.
+EU rebrand of [srsran/srsRAN_4G](https://github.com/srsran/srsRAN_4G), an open source SDR 4G/5G radio access network stack.
 
-- EU name: ORAN-COMMONS
-- Domain: 5G / OpenRAN 4G software radio suite
+- Licence: AGPL-3.0. Upstream licence, notices and credits are kept.
+- Open source: yes. This fork is public and fully open source.
+- What the system does: provides eNodeB, EPC and UE software for open mobile networks on SDR hardware.
+- What changed: README title, intro and badges; this notice. Flags, formats and public APIs are unchanged.
+- Buyer use case: EU telecom labs and private network operators need an open RAN stack for tests and pilots.

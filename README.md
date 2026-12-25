@@ -1,27 +1,11 @@
-srsRAN
-======
+# RAN Stack EU
 
-[![Build Status](https://github.com/srsran/srsRAN_4G/actions/workflows/ccpp.yml/badge.svg?branch=master&event=push)](https://github.com/srsran/srsRAN_4G/actions/workflows/ccpp.yml?query=branch%3Amaster+event%3Apush)
-[![E2E ZMQ test](https://github.com/srsran/srsRAN_4G/actions/workflows/e2e.yml/badge.svg?branch=master&event=push)](https://github.com/srsran/srsRAN_4G/actions/workflows/e2e.yml?query=branch%3Amaster+event%3Apush)
-[![CodeQL](https://github.com/srsran/srsRAN_4G/actions/workflows/codeql.yml/badge.svg?branch=master&event=push)](https://github.com/srsran/srsRAN_4G/actions/workflows/codeql.yml?query=branch%3Amaster+event%3Apush)
-[![TTCN-3 UE conformance test](https://github.com/srsran/srsRAN_4G/actions/workflows/ttcn3.yml/badge.svg?branch=master&event=push)](https://github.com/srsran/srsRAN_4G/actions/workflows/ttcn3.yml?query=branch%3Amaster+event%3Apush)
-[![CLA assistant](https://cla-assistant.io/readme/badge/srsran/srsRAN_4G)](https://cla-assistant.io/srsran/srsRAN_4G)
+[![EU open source fork](https://img.shields.io/badge/EU%20open%20source-fork-blue)](EU-REBRAND.md) [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-green)](LICENSE)
 
-srsRAN is an open source 4G software radio suite developed by [SRS](http://www.srs.io). For 5G RAN, see our new O-RAN CU/DU solution - [srsRAN Project](https://www.github.com/srsran/srsran_project).
+RAN Stack EU is the EU-branded, fully open-source fork of [srsRAN_4G](https://github.com/srsran/srsRAN_4G), a software radio access network stack for 4G and 5G research.
 
-See the [srsRAN 4G project pages](https://www.srsran.com) for information, guides and project news.
+- Upstream behaviour is kept: all flags, file formats and public APIs are unchanged.
+- Licence and author credits stay as upstream.
+- Rebrand notes: [EU-REBRAND.md](EU-REBRAND.md).
 
-The srsRAN suite includes:
-  * srsUE - a full-stack SDR 4G UE application with prototype 5G features
-  * srsENB - a full-stack SDR 4G eNodeB application
-  * srsEPC - a light-weight 4G core network implementation with MME, HSS and S/P-GW
-
-For application features, build instructions and user guides see the [srsRAN 4G documentation](https://docs.srsran.com/projects/4g/).
-
-For license details, see LICENSE file.
-
-Support
-=======
-
-Mailing list: https://lists.srsran.com/mailman/listinfo/srsran-users
-
+Upstream: https://github.com/srsran/srsRAN_4G
